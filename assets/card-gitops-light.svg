@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="270" viewBox="0 0 420 270" fill="none" role="img" aria-label="DevOps · GitOps · IaC">
+  <title>DevOps · GitOps · IaC — Multi-env delivery with Argo CD &amp; Terraform.</title>
+  <style>
+    .sans { font-family: 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes pulseLine {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .pulse { animation: pulseLine 3.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="419" height="269" rx="22" fill="#FFFFFF" stroke="#E3E3DE"/>
+  <rect x="14" y="14" width="392" height="164" rx="15" fill="#F5F5F2" stroke="#E3E3DE" stroke-width="0.8"/>
+  <text x="30" y="29" class="mono" font-size="9.5" letter-spacing="1.3" fill="#8C8C94">CLOUD &amp; DEVOPS</text>
+  <text x="382" y="29" text-anchor="end" class="mono" font-size="10" letter-spacing="1" fill="#8C8C94">ARCHITECTURE</text>
+  
+    <rect x="34" y="64" width="76" height="86" rx="10" fill="#FFFFFF" stroke="#E3E3DE"/>
+    <text x="72" y="102" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#0C0C0D">Azure</text>
+    <text x="72" y="117" text-anchor="middle" class="mono" font-size="8.5" fill="#5E5E64">DevOps CI</text>
+    <line x1="110" y1="107" x2="140" y2="107" stroke="#0C0C0D" stroke-width="1.2" class="pulse"/>
+    <circle cx="172" cy="107" r="32" fill="#0C0C0D"/>
+    <text x="172" y="104" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FFFFFF">Argo</text>
+    <text x="172" y="118" text-anchor="middle" class="mono" font-size="8.5" fill="#FFFFFF" opacity="0.8">GitOps</text>
+    <line x1="204" y1="107" x2="236" y2="107" stroke="#0C0C0D" stroke-width="1.2" class="pulse"/>
+    <rect x="236" y="54" width="150" height="30" rx="8" fill="#FFFFFF" stroke="#E3E3DE"/>
+    <text x="252" y="73" class="mono" font-size="9" fill="#0C0C0D">ENV / DEV</text>
+    <circle cx="366" cy="69" r="3.5" fill="#0C0C0D"/>
+    <rect x="236" y="92" width="150" height="30" rx="8" fill="#FFFFFF" stroke="#E3E3DE"/>
+    <text x="252" y="111" class="mono" font-size="9" fill="#0C0C0D">ENV / STAGE</text>
+    <circle cx="366" cy="107" r="3.5" fill="#0C0C0D" opacity="0.65"/>
+    <rect x="236" y="130" width="150" height="30" rx="8" fill="#EFEFEB" stroke="#E3E3DE"/>
+    <text x="252" y="149" class="mono" font-size="9" fill="#0C0C0D">ENV / PROD</text>
+    <circle cx="366" cy="145" r="3.5" fill="#0C0C0D" class="pulse"/>
+    
+  <text x="24" y="209" class="sans" font-size="17" font-weight="700" letter-spacing="-0.3" fill="#0C0C0D">DevOps · GitOps · IaC</text>
+  <text x="24" y="230" class="sans" font-size="12" fill="#5E5E64">Multi-env delivery with Argo CD &amp; Terraform.</text>
+  <circle cx="386" cy="216" r="14" fill="#EFEFEB" stroke="#E3E3DE"/>
+  <path d="M382 220L390 212M390 212H384M390 212V218" stroke="#0C0C0D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="24" y="253" class="mono" font-size="10" letter-spacing="0.6" fill="#8C8C94">github.com/vishesh-i-tech</text>
+</svg>

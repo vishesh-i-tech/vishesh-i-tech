@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="270" viewBox="0 0 420 270" fill="none" role="img" aria-label="Azure IaC Framework">
+  <title>Azure IaC Framework — YAML-driven Terraform, Key Vault &amp; OIDC CI/CD.</title>
+  <style>
+    .sans { font-family: 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes pulseLine {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .pulse { animation: pulseLine 3.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="419" height="269" rx="22" fill="#FFFFFF" stroke="#E3E3DE"/>
+  <rect x="14" y="14" width="392" height="164" rx="15" fill="#F5F5F2" stroke="#E3E3DE" stroke-width="0.8"/>
+  <text x="30" y="29" class="mono" font-size="9.5" letter-spacing="1.3" fill="#8C8C94">CLOUD &amp; DEVOPS</text>
+  <text x="382" y="29" text-anchor="end" class="mono" font-size="10" letter-spacing="1" fill="#8C8C94">STARRED</text>
+  
+    <rect x="34" y="54" width="160" height="106" rx="10" fill="#FFFFFF" stroke="#E3E3DE"/>
+    <text x="48" y="76" class="mono" font-size="9.5" fill="#0C0C0D">settings_main.yaml</text>
+    <line x1="48" y1="86" x2="180" y2="86" stroke="#D8D8D4"/>
+    <text x="48" y="103" class="mono" font-size="9" fill="#5E5E64">env: dev</text>
+    <text x="48" y="119" class="mono" font-size="9" fill="#5E5E64">provider: azurerm 5.5</text>
+    <text x="48" y="135" class="mono" font-size="9" fill="#5E5E64">vault: key_vault_ref</text>
+    <text x="48" y="150" class="mono" font-size="9" fill="#0C0C0D">oidc: enabled</text>
+    <path d="M194 107H228" stroke="#0C0C0D" stroke-width="1.2" class="pulse"/>
+    <circle cx="228" cy="107" r="3" fill="#0C0C0D"/>
+    <rect x="234" y="54" width="152" height="30" rx="8" fill="#0C0C0D"/>
+    <text x="310" y="73" text-anchor="middle" class="mono" font-size="9.5" fill="#FFFFFF">1. validate_yaml.py</text>
+    <rect x="234" y="92" width="152" height="30" rx="8" fill="#FFFFFF" stroke="#18181B" stroke-opacity="0.45"/>
+    <text x="310" y="111" text-anchor="middle" class="mono" font-size="9.5" fill="#0C0C0D">2. terraform plan</text>
+    <rect x="234" y="130" width="152" height="30" rx="8" fill="#EFEFEB" stroke="#E3E3DE"/>
+    <text x="310" y="149" text-anchor="middle" class="mono" font-size="9.5" fill="#5E5E64">3. post_deploy_audit</text>
+    
+  <text x="24" y="209" class="sans" font-size="17" font-weight="700" letter-spacing="-0.3" fill="#0C0C0D">Azure IaC Framework</text>
+  <text x="24" y="230" class="sans" font-size="12" fill="#5E5E64">YAML-driven Terraform, Key Vault &amp; OIDC CI/CD.</text>
+  <circle cx="386" cy="216" r="14" fill="#EFEFEB" stroke="#E3E3DE"/>
+  <path d="M382 220L390 212M390 212H384M390 212V218" stroke="#0C0C0D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="24" y="253" class="mono" font-size="10" letter-spacing="0.6" fill="#8C8C94">github.com/vishesh-i-tech</text>
+</svg>
