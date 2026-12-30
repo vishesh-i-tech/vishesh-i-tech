@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Adaptive Orbit Hub Hero (Light matches the minimalist Orbit aesthetic; Dark blends seamlessly with GitHub) -->
-<a href="https://vishesh-i-tech.github.io/vishesh-i-tech/">
+<a href="https://vishesh-i-tech.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/orbit-hero-light.svg" />
@@ -12,7 +12,7 @@
 <br /><br />
 
 <!-- Primary Action Pills -->
-<a href="https://vishesh-i-tech.github.io/vishesh-i-tech/">
+<a href="https://vishesh-i-tech.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg" />
@@ -244,7 +244,7 @@
   </a>
   <br /><br />
   <sub>
-    <a href="https://vishesh-i-tech.github.io/vishesh-i-tech/">Interactive Orbit</a> &nbsp;·&nbsp;
+    <a href="https://vishesh-i-tech.github.io/">Interactive Orbit</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/vishesh006">LinkedIn</a> &nbsp;·&nbsp;
     <a href="https://discord.gg/CjWz5YzMM">Discord</a> &nbsp;·&nbsp;
     <a href="https://github.com/vishesh-i-tech">GitHub</a>
