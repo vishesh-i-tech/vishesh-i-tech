@@ -97,7 +97,7 @@
   | **Azure Terraform Labs** | Cloud &amp; DevOps | HCL · Terraform · Azure | [Repo](https://github.com/vishesh-i-tech/azure-terraform-labs) |
   | **Hack Your College Life** | AI &amp; Analytics | Python · FastAPI | [Repo](https://github.com/vishesh-i-tech/Hack-College-Life-AI-) |
   | **Mental Health Analytics** | AI &amp; Analytics | Python · Jupyter · Streamlit | [Repo](https://github.com/vishesh-i-tech/mental-health-risk-prediction-) |
-  | **MySQL Multi-Connector** | Web &amp; Labs | HTML · PHP PDO · Flask · Node.js | [Repo](https://github.com/vishesh-i-tech/mysql-login-multi-connector) |
+  | **MySQL Multi-Connector** | Web &amp; Labs | HTML · PHP PDO · Node.js (Express) · MySQL | [Repo](https://github.com/vishesh-i-tech/mysql-login-multi-connector) |
 
 </details>
 
