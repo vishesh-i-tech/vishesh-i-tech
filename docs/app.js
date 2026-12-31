@@ -90,7 +90,7 @@ themeToggle.addEventListener('click', () => {
   const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   document.documentElement.setAttribute('data-theme', next);
   try {
-    localStorage.setItem('vishesh-orbit-theme', next);
+    localStorage.setItem('vishesh-orbit-theme-v2', next);
   } catch {}
   document.querySelectorAll('img.card-shot[data-dark]').forEach((img) => {
     const target = next === 'dark' ? img.dataset.dark : img.dataset.light;

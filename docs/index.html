@@ -1,20 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Vishesh Indorkar — Cloud & DevOps Architect, Full-Stack Engineer, and AI systems builder from Indore, India. Interactive Orbit portfolio." />
-  <meta name="theme-color" content="#F5F5F2" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#0B0C0F" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#F5F5F2" />
   <title>VISHESH — Orbit Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="stylesheet" href="styles.css" />
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('vishesh-orbit-theme');
-        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        var theme = saved || (prefersDark ? 'dark' : 'light');
+        var saved = localStorage.getItem('vishesh-orbit-theme-v2');
+        var theme = saved === 'dark' ? 'dark' : 'light';
         document.documentElement.setAttribute('data-theme', theme);
       } catch (e) {
         document.documentElement.setAttribute('data-theme', 'light');
