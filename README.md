@@ -1,31 +1,19 @@
 <div align="center">
 
-<!-- Auto-playing Orbit Portfolio Showcase (Live animated WebP — adapts to Light / Dark GitHub theme) -->
-<a href="https://vishesh-i-tech.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-showcase-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/orbit-showcase-light.webp" />
-    <img alt="VISHESH — Interactive Orbit Portfolio Showcase" src="assets/orbit-showcase-dark.webp" width="100%" />
-  </picture>
+<!-- Auto-playing Orbit Portfolio Showcase (Light Mode Animated WebP) -->
+<a href="https://vishesh-i-tech.github.io/vishesh-i-tech/">
+  <img alt="VISHESH — Interactive Orbit Portfolio Showcase" src="assets/orbit-showcase-light.webp" width="100%" />
 </a>
 
 <br /><br />
 
 <!-- Primary Action Pills -->
-<a href="https://vishesh-i-tech.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg" />
-    <img alt="Open Interactive Orbit Portfolio" src="assets/btn-portfolio-light.svg" height="40" />
-  </picture>
+<a href="https://vishesh-i-tech.github.io/vishesh-i-tech/">
+  <img alt="Open Interactive Orbit Portfolio" src="assets/btn-portfolio-light.svg" height="40" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:vishesh.i.tech@gmail.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/btn-talk-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/btn-talk-light.svg" />
-    <img alt="Let's talk via Email" src="assets/btn-talk-light.svg" height="40" />
-  </picture>
+  <img alt="Let's talk via Email" src="assets/btn-talk-light.svg" height="40" />
 </a>
 
 <br /><br />
@@ -61,60 +49,36 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/vishesh-i-tech/AZURE-Teraform-">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-azure-iac-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-azure-iac-light.webp" />
-          <img alt="Azure IaC Framework" src="assets/card-azure-iac-light.webp" width="100%" />
-        </picture>
+        <img alt="Azure IaC Framework" src="assets/card-azure-iac-light.webp" width="100%" />
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/vishesh-i-tech/DevOps-GitOps-IaC-">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-gitops-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-gitops-light.webp" />
-          <img alt="DevOps GitOps IaC" src="assets/card-gitops-light.webp" width="100%" />
-        </picture>
+        <img alt="DevOps GitOps IaC" src="assets/card-gitops-light.webp" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="https://site-saathi.vercel.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-sitesaathi-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-sitesaathi-light.webp" />
-          <img alt="SiteSaathi" src="assets/card-sitesaathi-light.webp" width="100%" />
-        </picture>
+        <img alt="SiteSaathi" src="assets/card-sitesaathi-light.webp" width="100%" />
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/vishesh-i-tech/Inventory-management">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-fleetkhata-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-fleetkhata-light.webp" />
-          <img alt="FleetKhata" src="assets/card-fleetkhata-light.webp" width="100%" />
-        </picture>
+        <img alt="FleetKhata" src="assets/card-fleetkhata-light.webp" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="https://surveypulse.vercel.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-surveypulse-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-surveypulse-light.webp" />
-          <img alt="SurveyPulse" src="assets/card-surveypulse-light.webp" width="100%" />
-        </picture>
+        <img alt="SurveyPulse" src="assets/card-surveypulse-light.webp" width="100%" />
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/vishesh-i-tech/SIH26103">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-paimana-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-paimana-light.webp" />
-          <img alt="PAIMANA AI" src="assets/card-paimana-light.webp" width="100%" />
-        </picture>
+        <img alt="PAIMANA AI" src="assets/card-paimana-light.webp" width="100%" />
       </a>
     </td>
   </tr>
@@ -186,7 +150,7 @@
 
 <br />
 
-<!-- GitHub Activity (Adaptive Light / Dark) -->
+<!-- GitHub Activity (Light Mode) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/div-metrics-dark.svg" />
@@ -197,27 +161,15 @@
 
 <div align="center">
   <a href="https://github.com/vishesh-i-tech">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=vishesh-i-tech&show_icons=true&bg_color=0d1117&title_color=f5f5f3&icon_color=a3a3ad&text_color=f5f5f3&border_color=262b35&border_radius=16&card_width=380" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=vishesh-i-tech&show_icons=true&bg_color=f5f5f2&title_color=0c0c0d&icon_color=5e5e64&text_color=0c0c0d&border_color=e3e3de&border_radius=16&card_width=380" />
-      <img alt="Vishesh GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=vishesh-i-tech&show_icons=true&bg_color=f5f5f2&title_color=0c0c0d&icon_color=5e5e64&text_color=0c0c0d&border_color=e3e3de&border_radius=16&card_width=380" />
-    </picture>
+    <img alt="Vishesh GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=vishesh-i-tech&show_icons=true&bg_color=f5f5f2&title_color=0c0c0d&icon_color=5e5e64&text_color=0c0c0d&border_color=e3e3de&border_radius=16&card_width=380" />
   </a>
   &nbsp;
   <a href="https://github.com/vishesh-i-tech">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=vishesh-i-tech&background=0d1117&border=262b35&stroke=262b35&ring=f5f5f3&fire=f5f5f3&currStreakNum=f5f5f3&sideNums=f5f5f3&currStreakLabel=a3a3ad&sideLabels=a3a3ad&dates=6e6e78&border_radius=16&card_width=400" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=vishesh-i-tech&background=f5f5f2&border=e3e3de&stroke=e3e3de&ring=0c0c0d&fire=0c0c0d&currStreakNum=0c0c0d&sideNums=0c0c0d&currStreakLabel=5e5e64&sideLabels=5e5e64&dates=8c8c94&border_radius=16&card_width=400" />
-      <img alt="Vishesh GitHub Streak" src="https://streak-stats.demolab.com/?user=vishesh-i-tech&background=f5f5f2&border=e3e3de&stroke=e3e3de&ring=0c0c0d&fire=0c0c0d&currStreakNum=0c0c0d&sideNums=0c0c0d&currStreakLabel=5e5e64&sideLabels=5e5e64&dates=8c8c94&border_radius=16&card_width=400" />
-    </picture>
+    <img alt="Vishesh GitHub Streak" src="https://streak-stats.demolab.com/?user=vishesh-i-tech&background=f5f5f2&border=e3e3de&stroke=e3e3de&ring=0c0c0d&fire=0c0c0d&currStreakNum=0c0c0d&sideNums=0c0c0d&currStreakLabel=5e5e64&sideLabels=5e5e64&dates=8c8c94&border_radius=16&card_width=400" />
   </a>
   <br /><br />
   <a href="https://github.com/vishesh-i-tech">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vishesh-i-tech&bg_color=0d1117&color=a3a3ad&line=f5f5f3&point=f5f5f3&area=true&area_color=f5f5f3&hide_border=false&radius=16" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vishesh-i-tech&bg_color=f5f5f2&color=5e5e64&line=0c0c0d&point=0c0c0d&area=true&area_color=0c0c0d&hide_border=false&radius=16" />
-      <img alt="Vishesh Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vishesh-i-tech&bg_color=f5f5f2&color=5e5e64&line=0c0c0d&point=0c0c0d&area=true&area_color=0c0c0d&hide_border=false&radius=16" width="100%" />
-    </picture>
+    <img alt="Vishesh Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vishesh-i-tech&bg_color=f5f5f2&color=5e5e64&line=0c0c0d&point=0c0c0d&area=true&area_color=0c0c0d&hide_border=false&radius=16" width="100%" />
   </a>
 </div>
 
@@ -236,15 +188,11 @@
   <p>Open to Cloud &amp; DevOps roles, full-stack product builds, AI prototypes, and open-source collaboration.</p>
   <br />
   <a href="mailto:vishesh.i.tech@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-talk-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/btn-talk-light.svg" />
-      <img alt="Let's talk" src="assets/btn-talk-light.svg" height="44" />
-    </picture>
+    <img alt="Let's talk" src="assets/btn-talk-light.svg" height="44" />
   </a>
   <br /><br />
   <sub>
-    <a href="https://vishesh-i-tech.github.io/">Interactive Orbit</a> &nbsp;·&nbsp;
+    <a href="https://vishesh-i-tech.github.io/vishesh-i-tech/">Interactive Orbit</a> &nbsp;·&nbsp;
     <a href="https://linkedin.com/in/vishesh006">LinkedIn</a> &nbsp;·&nbsp;
     <a href="https://discord.gg/CjWz5YzMM">Discord</a> &nbsp;·&nbsp;
     <a href="https://github.com/vishesh-i-tech">GitHub</a>
