@@ -95,6 +95,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/AZURE-Teraform-',
     liveUrl: null,
     visualType: 'azure-iac',
+    shotDark: 'assets/shots/azure-iac-dark.webp',
+    shotLight: 'assets/shots/azure-iac-light.webp',
   },
   {
     id: 'devops-gitops',
@@ -114,6 +116,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/DevOps-GitOps-IaC-',
     liveUrl: null,
     visualType: 'gitops',
+    shotDark: 'assets/shots/devops-gitops-dark.webp',
+    shotLight: 'assets/shots/devops-gitops-light.webp',
   },
   {
     id: 'terraform-labs',
@@ -133,6 +137,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/azure-terraform-labs',
     liveUrl: null,
     visualType: 'terraform-labs',
+    shotDark: 'assets/shots/terraform-labs-dark.webp',
+    shotLight: 'assets/shots/terraform-labs-light.webp',
   },
 
   // Full-Stack
@@ -154,6 +160,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/CONSTRUCTION-Sw',
     liveUrl: 'https://site-saathi.vercel.app',
     visualType: 'sitesaathi',
+    shotDark: 'assets/shots/sitesaathi.webp',
+    shotLight: 'assets/shots/sitesaathi.webp',
   },
   {
     id: 'fleetkhata',
@@ -173,6 +181,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/Inventory-management',
     liveUrl: null,
     visualType: 'fleetkhata',
+    shotDark: 'assets/shots/fleetkhata.webp',
+    shotLight: 'assets/shots/fleetkhata.webp',
   },
   {
     id: 'surveypulse',
@@ -192,6 +202,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/SurveyPulse',
     liveUrl: 'https://surveypulse.vercel.app',
     visualType: 'surveypulse',
+    shotDark: 'assets/shots/surveypulse-dark.webp',
+    shotLight: 'assets/shots/surveypulse-light.webp',
   },
   {
     id: 'fieldlog',
@@ -211,6 +223,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/FieldLog',
     liveUrl: null,
     visualType: 'fieldlog',
+    shotDark: 'assets/shots/fieldlog-dark.webp',
+    shotLight: 'assets/shots/fieldlog-light.webp',
   },
 
   // AI & Analytics
@@ -232,6 +246,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/SIH26103',
     liveUrl: null,
     visualType: 'paimana',
+    shotDark: 'assets/shots/paimana.webp',
+    shotLight: 'assets/shots/paimana.webp',
   },
   {
     id: 'hack-college-ai',
@@ -251,6 +267,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/Hack-College-Life-AI-',
     liveUrl: null,
     visualType: 'fastapi',
+    shotDark: 'assets/shots/hack-college-ai.webp',
+    shotLight: 'assets/shots/hack-college-ai.webp',
   },
   {
     id: 'mental-health',
@@ -270,6 +288,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/mental-health-risk-prediction-',
     liveUrl: null,
     visualType: 'analytics',
+    shotDark: 'assets/shots/mental-health.webp',
+    shotLight: 'assets/shots/mental-health.webp',
   },
 
   // Web & Labs
@@ -291,6 +311,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/VK-Coaching-RECORDS',
     liveUrl: 'https://vk-coaching-records.vercel.app',
     visualType: 'classdesk',
+    shotDark: 'assets/shots/classdesk.webp',
+    shotLight: 'assets/shots/classdesk.webp',
   },
   {
     id: 'inborn-talent',
@@ -310,6 +332,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/INBORN-TALENT-',
     liveUrl: null,
     visualType: 'editorial',
+    shotDark: 'assets/shots/inborn-talent.webp',
+    shotLight: 'assets/shots/inborn-talent.webp',
   },
   {
     id: 'mysql-multi',
@@ -329,6 +353,8 @@ export const PROJECTS = [
     repoUrl: 'https://github.com/vishesh-i-tech/mysql-login-multi-connector',
     liveUrl: null,
     visualType: 'connector',
+    shotDark: 'assets/shots/mysql-multi.webp',
+    shotLight: 'assets/shots/mysql-multi.webp',
   },
 ];
 

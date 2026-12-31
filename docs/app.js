@@ -92,6 +92,10 @@ themeToggle.addEventListener('click', () => {
   try {
     localStorage.setItem('vishesh-orbit-theme', next);
   } catch {}
+  document.querySelectorAll('img.card-shot[data-dark]').forEach((img) => {
+    const target = next === 'dark' ? img.dataset.dark : img.dataset.light;
+    if (target && img.getAttribute('src') !== target) img.setAttribute('src', target);
+  });
 });
 
 // Splash dismiss
@@ -123,12 +127,33 @@ if (hasFinePointer && !prefersReducedMotion) {
   requestAnimationFrame(tickCursor);
 }
 
-// ==================== BESPOKE PROJECT VISUALS ====================
+// ==================== PROJECT UI VISUALS ====================
 function renderProjectVisual(project, inModal = false) {
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
   const badgeHtml = !inModal && project.badge
     ? `<span class="card-visual-badge">${esc(project.badge)}</span>`
     : '';
-  const tagHtml = `<span class="card-visual-tag">${esc(project.repoName)}</span>`;
+  const tagHtml = !inModal
+    ? `<span class="card-visual-tag">${esc(project.repoName)}</span>`
+    : '';
+
+  if (project.shotDark || project.shotLight) {
+    const srcDark = project.shotDark || project.shotLight;
+    const srcLight = project.shotLight || project.shotDark;
+    const src = isDark ? srcDark : srcLight;
+    return `
+      <img
+        class="card-shot"
+        src="${esc(src)}"
+        data-dark="${esc(srcDark)}"
+        data-light="${esc(srcLight)}"
+        alt="${esc(project.title)} UI preview"
+        loading="${inModal ? 'eager' : 'lazy'}"
+        decoding="async"
+      />
+      ${tagHtml}${badgeHtml}
+    `;
+  }
 
   let inner = '';
   switch (project.visualType) {
@@ -468,7 +493,7 @@ function renderOrbit() {
       return { node, sx: p.sx, sy: p.sy, z: p.z };
     });
 
-    // Enforce clear breathing room around the central VISHESH / INDORKAR wordmark and between sibling pills
+    // Enforce clear breathing room around the central VISHESH wordmark and between sibling pills
     const safeCenterRx = Math.min(stageW * 0.16, 148);
     const safeCenterRy = Math.min(stageH * 0.11, 74);
     for (let iter = 0; iter < 5; iter++) {

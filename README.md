@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Adaptive Orbit Hub Hero (Light matches the minimalist Orbit aesthetic; Dark blends seamlessly with GitHub) -->
+<!-- Auto-playing Orbit Portfolio Showcase (Live animated WebP — adapts to Light / Dark GitHub theme) -->
 <a href="https://vishesh-i-tech.github.io/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/orbit-hero-light.svg" />
-    <img alt="Vishesh Indorkar — A small universe of builds" src="assets/orbit-hero-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-showcase-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/orbit-showcase-light.webp" />
+    <img alt="VISHESH — Interactive Orbit Portfolio Showcase" src="assets/orbit-showcase-dark.webp" width="100%" />
   </picture>
 </a>
 
@@ -62,18 +62,18 @@
     <td align="center" width="50%">
       <a href="https://github.com/vishesh-i-tech/AZURE-Teraform-">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-azure-iac-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-azure-iac-light.svg" />
-          <img alt="Azure IaC Framework" src="assets/card-azure-iac-light.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-azure-iac-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-azure-iac-light.webp" />
+          <img alt="Azure IaC Framework" src="assets/card-azure-iac-light.webp" width="100%" />
         </picture>
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/vishesh-i-tech/DevOps-GitOps-IaC-">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-gitops-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-gitops-light.svg" />
-          <img alt="DevOps GitOps IaC" src="assets/card-gitops-light.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-gitops-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-gitops-light.webp" />
+          <img alt="DevOps GitOps IaC" src="assets/card-gitops-light.webp" width="100%" />
         </picture>
       </a>
     </td>
@@ -82,18 +82,18 @@
     <td align="center" width="50%">
       <a href="https://site-saathi.vercel.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-sitesaathi-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-sitesaathi-light.svg" />
-          <img alt="SiteSaathi" src="assets/card-sitesaathi-light.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-sitesaathi-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-sitesaathi-light.webp" />
+          <img alt="SiteSaathi" src="assets/card-sitesaathi-light.webp" width="100%" />
         </picture>
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/vishesh-i-tech/Inventory-management">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-fleetkhata-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-fleetkhata-light.svg" />
-          <img alt="FleetKhata" src="assets/card-fleetkhata-light.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-fleetkhata-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-fleetkhata-light.webp" />
+          <img alt="FleetKhata" src="assets/card-fleetkhata-light.webp" width="100%" />
         </picture>
       </a>
     </td>
@@ -102,18 +102,18 @@
     <td align="center" width="50%">
       <a href="https://surveypulse.vercel.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-surveypulse-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-surveypulse-light.svg" />
-          <img alt="SurveyPulse" src="assets/card-surveypulse-light.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-surveypulse-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-surveypulse-light.webp" />
+          <img alt="SurveyPulse" src="assets/card-surveypulse-light.webp" width="100%" />
         </picture>
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/vishesh-i-tech/SIH26103">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-paimana-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-paimana-light.svg" />
-          <img alt="PAIMANA AI" src="assets/card-paimana-light.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-paimana-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-paimana-light.webp" />
+          <img alt="PAIMANA AI" src="assets/card-paimana-light.webp" width="100%" />
         </picture>
       </a>
     </td>
